@@ -80,7 +80,7 @@ distillation_loss: dmd
 use_copula_loss: true
 copula_loss_weight: 0.1
 copula_temperature: 0.1
-copula_batch_weight: 0
+copula_batch_weight: 1
 copula_frame_weight: 1
 
 # Negative prompt
